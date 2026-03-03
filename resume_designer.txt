@@ -1,0 +1,23 @@
+Priya Iyer
+Senior Graphic Designer
+priya.iyer@email.com | 555-0777
+
+Summary:
+Creative professional with 8 years of experience in brand identity, UI/UX design, and digital marketing campaigns. Passionate about visual storytelling and clean aesthetics.
+
+Skills:
+- Adobe Creative Suite (Photoshop, Illustrator, InDesign)
+- Figma, Sketch, Webflow
+- Typography, Color Theory, Print Design
+
+Experience:
+Creative Studio X | Lead Designer | 2019 - Present
+- Managed brand refreshes for over 20+ clients in the tech and fashion industries.
+- Directed a team of 3 junior designers and oversaw all project deliverables.
+
+Design Hub | Graphic Designer | 2015 - 2019
+- Created marketing collateral and social media assets.
+- Collaborated with web developers to ensure design fidelity during implementation.
+
+Education:
+Bachelor of Fine Arts | National Institute of Design (NID), Ahmedabad

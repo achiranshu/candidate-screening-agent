@@ -1,0 +1,27 @@
+Ananya Sharma
+Product Manager
+ananya.sharma@email.com | 555-0123 | LinkedIn: ananyas-pm
+
+Summary:
+Results-oriented Product Manager with 4 years of experience in the fintech space. Expert at translating customer pain points into actionable product requirements and leading cross-functional teams to deliver high-impact features.
+
+Skills:
+- Product Strategy, Roadmap Planning, Market Research
+- Analytics: SQL (Advanced), Looker, Mixpanel, Google Analytics
+- Tools: Jira, Confluence, Figma, Slack
+- Methodologies: Agile, Scrum, Kanban
+
+Experience:
+FinTech Flow | Product Manager | 2021 - Present
+- Led the end-to-end development of a new mobile mobile onboarding flow, increasing conversion rate by 22% within 6 months.
+- Managed a cross-functional team of 8 (Eng, Design, QA) to deliver monthly releases.
+- Conducted over 50+ user interviews to define the roadmap for the Q3 '23 product pillar.
+- Utilized SQL to build automated dashboards, reducing reporting time for the executive team by 40%.
+
+PayBright | Associate Product Manager | 2019 - 2021
+- Supported the Senior PM in defining requirements for the payment gateway integration.
+- Managed the product backlog and prioritized bugs based on customer impact.
+- Collaborated with UX designers to create wireframes and prototypes for A/B testing.
+
+Education:
+B.S. in Business Administration | Indian Institute of Management (IIM), Bangalore

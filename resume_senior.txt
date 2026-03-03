@@ -1,0 +1,25 @@
+Rajesh Malhotra
+Director of Product Management
+rajesh.malhotra@email.com | 555-0987
+
+Summary:
+Strategic product leader with over 12 years of experience building and scaling global consumer products. Proven track record of managing $50M+ P&L and leading teams of 40+ PMs and designers.
+
+Skills:
+- Executive Leadership, Product Governance, M&A
+- Market Expansion, Pricing Strategy, Growth Hacking
+- Advanced Data Analytics, OKR Frameworks
+
+Experience:
+Global Payments Corp | Director of Product | 2018 - Present
+- Defined the 5-year vision for the merchant services division, overseeing a portfolio of 15 products.
+- Scaled the PM organization from 12 to 45 members.
+- Spearheaded the acquisition of two boutique AI startups to integrate ML into fraud detection.
+
+TechGiant Inc | Senior Product Manager | 2012 - 2018
+- Led the "Checkout Experiences" team, improving global transaction success rates by 15%.
+- Worked directly with the CPO to define the mobile-first strategy.
+
+Education:
+MBA | Indian School of Business (ISB)
+B.Tech in Computer Science | IIT Bombay

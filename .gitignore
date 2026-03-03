@@ -1,0 +1,11 @@
+.env
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+*.pdf
+# Avoid uploading samples if they contain sensitive data
+# sample_resume.txt
+# resume_*.txt

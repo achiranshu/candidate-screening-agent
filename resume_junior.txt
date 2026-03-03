@@ -1,0 +1,24 @@
+Ishaan Gupta
+Associate Product Manager Candidate
+ishaan.gupta@email.com | 555-0444
+
+Summary:
+Recent graduate with a passion for user-centric design and data analysis. Seeking an entry-level Product Manager role to apply my skills in problem-solving and market research.
+
+Skills:
+- Market Research, User Personas, Trello
+- Basic SQL, Python, Excel
+- Figma (Beginner)
+
+Experience:
+Local Startup | Product Intern | Summer 2023
+- Assisted in conducting user testing for a new feature.
+- Documented bug reports and verified fixes.
+- Created weekly competitive analysis reports for the founding team.
+
+University Bookstore | Sales Associate | 2021 - 2023
+- Managed inventory and assisted customers.
+- Developed a new shelf-organization system that improved stocking efficiency.
+
+Education:
+B.Tech | Delhi Technological University | Graduated 2023

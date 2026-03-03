@@ -1,0 +1,14 @@
+Title: Product Manager
+Location: Hybrid / San Francisco, CA
+Experience: 3-5 Years
+
+Role Overview:
+We are looking for a data-driven Product Manager to lead the development of our core customer platform. You will work closely with engineering, design, and marketing to define the product roadmap and execute on key features.
+
+Requirements:
+- 3-5 years of experience in product management, preferably in B2B SaaS.
+- Strong analytical skills with proficiency in SQL and data visualization tools (e.g., Tableau, Looker).
+- Proven track record of launching successful features from discovery to delivery.
+- Excellent communication and stakeholder management skills.
+- Experience with Agile methodologies and Jira.
+- Bonus: Technical background or experience working on AI-driven products.
